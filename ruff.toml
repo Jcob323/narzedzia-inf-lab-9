@@ -1,0 +1,7 @@
+[lint]
+select = ["ALL"]
+[lint]
+ignore = [
+  "T201",  # print()
+  "D1",    # missing docstrings
+]
